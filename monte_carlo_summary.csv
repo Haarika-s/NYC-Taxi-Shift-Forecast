@@ -1,0 +1,4 @@
+shift,average_revenue,std_revenue,percentile_5,percentile_95,probability_below_200,average_trips
+Afternoon (14–22),380.93,61.09,290.03,482.15,0.04,16.03
+Evening (22–06),422.45,68.42,322.97,538.58,0.0,18.19
+Morning (06–14),375.85,61.62,284.21,481.92,0.0,16.13
