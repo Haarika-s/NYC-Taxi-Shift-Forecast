@@ -6,7 +6,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 st.set_page_config(page_title='Shift Forecast | NYC Yellow Taxi', page_icon='🚕', layout='wide')
-BASE=Path(__file__).parent/'data'
+BASE=Path(__file__).parent
 SHIFTS=['Morning (06–14)','Afternoon (14–22)','Evening (22–06)']
 NAMES=dict(zip(SHIFTS,['Morning · 6 AM–2 PM','Afternoon · 2 PM–10 PM','Evening · 10 PM–6 AM']))
 COLORS={SHIFTS[0]:'#3D82B7',SHIFTS[1]:'#E6A322',SHIFTS[2]:'#6558A6'}
